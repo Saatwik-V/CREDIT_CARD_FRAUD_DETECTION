@@ -107,7 +107,7 @@ Contains:
 ### ✅ Folder Structure
 
 ```
-CREDIT_CARD_FRAUD_DETECTION/
+credit-card-fraud-detection/
 ├── data/                              ← All intermediate matrices
 │   ├── dataset.csv
 │   ├── A_matrix.npy
