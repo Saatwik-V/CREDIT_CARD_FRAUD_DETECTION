@@ -1,7 +1,7 @@
 ## 🎯 Project Structure at a Glance
 
 ```
-CREDIT_CARD_FRAUD_DETECTION/
+credit-card-fraud-detection/
 │
 ├── 📊 data/                          (Intermediate matrices & original dataset)
 │   ├── dataset.csv                   Original 10,000 transactions

@@ -20,7 +20,7 @@ This project demonstrates a **Linear Algebra-Based Approach** to credit card fra
 ## Project Structure
 
 ```
-CREDIT_CARD_FRAUD_DETECTION/
+credit-card-fraud-detection/
 ├── data/                          # Matrices and intermediate results
 │   ├── dataset.csv               # Original dataset
 │   ├── A_matrix.npy              # Feature matrix (10000 × 12)
